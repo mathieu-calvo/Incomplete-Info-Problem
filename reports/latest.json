@@ -7,47 +7,47 @@
       "hero_name": "PPO",
       "villain_name": "Fish",
       "hands": 20000,
-      "mbbph": 4.425,
-      "ci95": 49.33470577203466,
-      "hero_wins": 9584,
-      "villain_wins": 9609,
-      "ties": 807
+      "mbbph": 10.25,
+      "ci95": 31.729630600873744,
+      "hero_wins": 9612,
+      "villain_wins": 9646,
+      "ties": 742
     },
     {
       "opponent": "strength",
       "hero_name": "PPO",
       "villain_name": "StrengthHand",
       "hands": 20000,
-      "mbbph": -1242.9,
-      "ci95": 87.64874159018096,
-      "hero_wins": 9552,
-      "villain_wins": 9672,
-      "ties": 776
+      "mbbph": -1300.65,
+      "ci95": 70.27040092463189,
+      "hero_wins": 9456,
+      "villain_wins": 9728,
+      "ties": 816
     },
     {
       "opponent": "starting",
       "hero_name": "PPO",
       "villain_name": "StartingHand",
       "hands": 20000,
-      "mbbph": -244.0,
-      "ci95": 74.589218595562,
-      "hero_wins": 9678,
-      "villain_wins": 9525,
-      "ties": 797
+      "mbbph": -344.775,
+      "ci95": 56.7358736044809,
+      "hero_wins": 9452,
+      "villain_wins": 9730,
+      "ties": 818
     },
     {
       "opponent": "random",
       "hero_name": "PPO",
       "villain_name": "Random",
       "hands": 20000,
-      "mbbph": 1614.325,
-      "ci95": 42.60276476570311,
-      "hero_wins": 18308,
-      "villain_wins": 1570,
-      "ties": 122
+      "mbbph": 1439.425,
+      "ci95": 37.25309726232614,
+      "hero_wins": 18132,
+      "villain_wins": 1718,
+      "ties": 150
     }
   ],
   "vs_previous_mbbph": null,
-  "lbr_mbbph": 2343.0,
+  "lbr_mbbph": 2290.0,
   "regressed": false
 }
